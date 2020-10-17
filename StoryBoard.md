@@ -1,0 +1,1 @@
+![StoryBoard](https://github.com/CMPUT301F20T32/BookIt/blob/main/doc/UI/StoryBoard.png)
