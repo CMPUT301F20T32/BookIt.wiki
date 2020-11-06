@@ -1,5 +1,5 @@
 ## Login/ Signup
-![](https://github.com/CMPUT301F20T32/BookIt/blob/main/doc/UI/Login_Signup.png)
+![](https://github.com/CMPUT301F20T32/BookIt/blob/main/doc/UI/Login:Signup.png)
 
 ## Borrower
 ![](https://github.com/CMPUT301F20T32/BookIt/blob/main/doc/UI/Borrower.png)
