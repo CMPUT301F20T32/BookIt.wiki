@@ -1,0 +1,2 @@
+# Testing Strategy
+The methodology that we used to follow to test our code was to have iteration cycles be as quick as possible. Following this, we have not implemented unit test for Firebase related API calls *for part 3*. The unexpected inputs by the user are all handled through UI changes and the call to Firebase services are always made with expected inputs, so logically, their point of failure would be due to hinded internet connection (or lackthereof). However, we have implemented unit tests for other classes as we saw fit.
