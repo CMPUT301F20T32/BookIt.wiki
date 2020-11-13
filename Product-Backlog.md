@@ -9,12 +9,11 @@ Story points: 2
 Risk level: medium
 
 #### US 01.02.01
-As an owner, I want the book description by scanning it off the book (at least the ISBN),
-so that a borrower can easily decide (without reading the whole book) if a particular book is of interest to them by quickly reading the description.
+As an owner, I want the book description by scanning it off the book (at least the ISBN), so that the owner can add the book to the app.
 
 Story points: 2
 
-Risk level: medium
+Risk level: High
 
 #### US 01.03.01
 As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed,
@@ -155,7 +154,7 @@ Risk level: medium
 
 #### US 05.03.01
 
-As a borrower, I want to be notified of an accepted request, so that I can receive the book in a timely manner.
+As a borrower, I want to be notified of an accepted request, so that I can receive the book promptly.
 
 Story points: 3
 
@@ -163,7 +162,7 @@ Risk level: medium
 
 #### US 05.04.01
 
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I can see all of the books that I am able to receive.
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I can see all of the books that I can receive.
 
 Story points: 3
 
@@ -177,14 +176,14 @@ As an owner, I want to hand over a book by scanning the book ISBN code and denot
 
 Story points: 2
 
-Risk level: medium
+Risk level: High
 
 #### US 06.02.01
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, in order to securely confirm that I have it.
 
 Story points: 2
 
-Risk level: medium
+Risk level: High
 
 #### US 06.03.01
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username, so that I can see which ones the system claims I possess.
@@ -201,14 +200,14 @@ As a borrower, I want to hand over a book I borrowed by scanning the book ISBN c
 
 Story points: 2
 
-Risk level: medium
+Risk level: High
 
 #### US 07.02.01
 As an owner, I want to receive a returned book by scanning the book ISBN code so I can confirm I have it available to be requested once again.
 
 Story points: 2
 
-Risk level: medium
+Risk level: High
 
 ### Photographs
 
