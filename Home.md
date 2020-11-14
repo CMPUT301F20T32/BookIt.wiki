@@ -9,3 +9,7 @@ BookIt is an Android mobile application that allows owners to record the books t
 4. Phi Long Lai
 5. Nicholas Rebstock
 6. Alisha Crasta
+
+## How does BookIt get information of a book when a user adds a new book (by scanning)?
+
+BookIt uses the Google Books API (search by ISBN) to get the relevant information of the book and display it to the user. If the book (with the ISBN) is not available on the Google Books API, then BookIt searches for the book within its own database to find a match.
