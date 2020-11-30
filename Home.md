@@ -25,3 +25,11 @@ We used Github Actions for CI, which tests the build, unit tests, Intent tests (
 1. Sync/Re-sync the Gradle files
 2. Clean Project
 3. Re-build Project
+
+## Saving memory
+
+BookIt uses RecyclerView to lower memory requirements for the app as a list of books with images can consume a lot of memory.
+
+## Storing Images
+
+BookIt uses Firebase Storage to store images so that it doesn't take up storage in the phone
