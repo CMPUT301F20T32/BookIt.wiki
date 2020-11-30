@@ -15,3 +15,7 @@ BookIt is an Android mobile application that allows owners to record the books t
 BookIt uses the Google Books API (search by ISBN) to get the relevant information of the book and display it to the user. If the book (with the ISBN) is not available on the Google Books API, then BookIt searches for the book within its own database to find a match.
 
 Query used for searching (ISBN will change according to the book): https://www.googleapis.com/books/v1/volumes?q=isbn:9781471138478
+
+## Continuous Integration
+
+We used Github Actions for CI, which tests the build, unit tests, Intent tests (UI tests) among other things.
