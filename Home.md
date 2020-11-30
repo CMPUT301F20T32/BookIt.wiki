@@ -28,7 +28,7 @@ We used Github Actions for CI, which tests the build, unit tests, Intent tests (
 
 ## Saving memory
 
-BookIt uses RecyclerView to lower memory requirements for the app as a list of books with images can consume a lot of memory.
+BookIt uses RecyclerView to lower memory usage of the app because a list of books with images can consume a lot of memory.
 
 ## Storing Images
 
