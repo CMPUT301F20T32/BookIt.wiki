@@ -19,3 +19,9 @@ Query used for searching (ISBN will change according to the book): https://www.g
 ## Continuous Integration
 
 We used Github Actions for CI, which tests the build, unit tests, Intent tests (UI tests) among other things.
+
+## Something doesn't work in Android Studio?
+
+1. Sync/Re-sync the Gradle files
+2. Clean Project
+3. Re-build Project
